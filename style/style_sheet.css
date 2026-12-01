@@ -1,0 +1,139 @@
+body{
+    background: #F4F7FB;
+    font-family: Arial, Helvetica, sans-serif;
+}
+div.Header{
+    background: #18487B;
+    border: none;
+    border-radius: 10px;
+    width: 70%;
+    text-align: center;
+    margin: 10px auto;
+    padding: 20px;
+}
+div.Header h1{
+    color: white;
+}
+div.Header p{
+    color: #B9DCFF;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+div.Header table{
+    color: white;
+    margin: 0 auto;
+    border-spacing:10px ;
+}
+div.Header table td{
+    background: #2A5685;
+    border:1px solid #B9DCFF ;
+    border-radius: 20px;
+    padding: 10px;
+    margin: 0 auto;
+}
+div.About_Me, div.Skills, div.Experience {
+    background: white;
+    border: none;
+    border-radius: 10px;
+    width: 70%;
+    margin: 25px auto;
+    padding: 20px;
+}
+h2{
+    color: #0B3D73;
+}
+hr{
+    border:1px solid #DCEEFF;
+}
+div.About_Me table{
+    border: none;
+    border-spacing:20px ;
+}
+div.About_Me img{
+    width: 200px;
+    height: 200px;
+    border: none;
+    border-radius: 50%;
+}
+div.About_Me span{
+    color: #0B65AD;
+    font-weight: bold;
+}
+div.About_Me button{
+    background:#0B65AD;
+    color: white;
+    padding: 20px;
+    border: none;
+    border-radius: 15px;
+}
+div.Skills table{
+    border: none;
+    border-spacing:20px
+}
+div.Skills table tr{
+    background: #FAFCFF;
+}
+div.Skills table tr td{
+    padding: 20px;
+    border: 1px solid #DBEAFE;
+    border-radius: 10%;
+}
+div.Skills table tr td h3{
+    color:#0B65AD ;
+}
+div.Experience1 table, div.Experience2 table {
+    background: #F8FAFC;
+    width: 95%;
+    border: 1px solid #DBEAFE;
+    border-left:5px solid #0B65AD;
+    border-radius: 10px;
+    border-spacing: 20px;
+    margin: 20px auto;
+}
+div.Experience1 img, div.Experience2 img {
+    width: 100px;
+}
+div.Experience1 td h4,div.Experience2 td h4{
+    color:#0B65AD ;
+}
+div.Contact_Me{
+    background: #18487B;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    width: 70%;
+    margin: 25px auto;
+    padding: 20px;
+}
+div.Contact_Me h2{
+    color: white;
+}
+div.Contact_Me hr{
+    border:1px solid #DCEEFF;
+}
+div.Contact_Me table{
+    border-spacing: 30px;
+
+}
+div.Contact_Me td{
+    background: #305B88;
+    padding: 20px;
+    border: 1px solid #DBEAFE;
+    border-radius: 10px;
+    border-spacing: 30px;
+}
+div.Rights{
+    background: #071A35;
+    border: none;
+    border-radius: 10px;
+    width: 70%;
+    margin: 25px auto;
+    padding: 20px;
+    color: whitesmoke;
+    text-align: center;
+}
+div.Rights span{
+    color: #59C8FF;
+}
